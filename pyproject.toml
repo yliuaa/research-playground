@@ -1,5 +1,5 @@
 [project]
-name = "research-project-template"
+name = "research-playground"
 version = "0.1.0"
 description = "Reusable research-project scaffold: methods / benchmark / explorations / experiments."
 readme = "README.md"
