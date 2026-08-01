@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+uv.lock
+
+logs/
+
+# Downloaded benchmark corpora and generated evaluation artifacts.
+benchmark/raw/
+benchmark/processed/
+explorations/outputs/
+experiments/outputs/
+checkpoints/
+
+.pytest_cache
+.ruff_cache
